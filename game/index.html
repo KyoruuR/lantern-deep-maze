@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lantern Deep — a maze of sunken light</title>
+<style>
+  html, body { margin: 0; padding: 0; height: 100%; background: #071018; overflow: hidden; }
+  #stage { position: fixed; inset: 0; display: grid; place-items: center;
+    background: radial-gradient(1200px 700px at 50% 38%, #12303a 0%, #071018 68%); }
+  canvas { display: block; box-shadow: 0 24px 80px rgba(0,0,0,.65), 0 0 0 1px rgba(255,214,140,.16);
+    border-radius: 10px; touch-action: none; cursor: crosshair; }
+</style>
+</head>
+<body>
+<div id="stage"><canvas id="game" width="1280" height="720"></canvas></div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
